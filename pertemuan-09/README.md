@@ -8,11 +8,6 @@
 **NIM:** 20403010016
 **Kelas:** A
 
----
-
-## 1. Hasil Eksekusi Program
-
-Pada praktikum ini, program dibuat untuk memahami cara membangun dan mengelola struktur data Binary Tree menggunakan Python. Program juga menerapkan beberapa metode traversal untuk mengunjungi setiap simpul (node) dalam pohon.
 
 ### A. Hasil Eksekusi Program
 
@@ -28,7 +23,7 @@ Pengujian dilakukan menggunakan `pytest` untuk memastikan setiap fungsi yang dib
 
 ---
 
-## 2. Jawaban Pertanyaan Analisis
+## Jawaban Pertanyaan Analisis
 
 ### 1. Termasuk kategori apakah Binary Tree yang dibangun pada Tugas 1?
 
@@ -88,18 +83,4 @@ Walaupun kedua pohon memiliki struktur yang berbeda, hasil traversal-nya tetap s
 
 Dari contoh tersebut, dapat diketahui bahwa dua pohon yang berbeda bisa menghasilkan urutan Pre-Order dan Post-Order yang sama.
 
-Oleh karena itu, diperlukan In-Order Traversal sebagai informasi tambahan agar posisi simpul dapat diketahui dengan lebih jelas. Namun, untuk pohon umum yang memiliki simpul dengan satu anak, ketiga urutan traversal tersebut pun perlu dilengkapi dengan informasi struktur atau penanda tambahan agar rekonstruksinya benar-benar unik.
-
----
-
-## 3. Kesimpulan
-
-Berdasarkan praktikum yang telah dilakukan, dapat dipahami bahwa Binary Tree merupakan struktur data yang memiliki hubungan antara simpul induk dan simpul anak. Setiap simpul dapat memiliki maksimal dua anak, yaitu anak kiri dan anak kanan.
-
-Melalui praktikum ini, saya mempelajari cara membangun Binary Tree, mengenali jenis-jenis Binary Tree, serta memahami metode traversal seperti Pre-Order, In-Order, Post-Order, dan Breadth-First Search (BFS).
-
-Selain itu, saya juga memahami bahwa pemilihan metode traversal perlu disesuaikan dengan kebutuhan program. Contohnya, Post-Order digunakan untuk menghitung ukuran direktori dan menghapus folder karena simpul anak harus diproses terlebih dahulu sebelum simpul induknya.
-
-Pengujian menggunakan Unit Testing juga membantu memastikan bahwa fungsi-fungsi yang dibuat dapat berjalan sesuai dengan hasil yang diharapkan.
-
-Dengan praktikum ini, pemahaman mengenai struktur data Binary Tree dan penerapannya dalam pemrograman Python menjadi lebih baik.
+Oleh karena itu, diperlukan In-Order Traversal sebagai informasi tambahan agar posisi simpul dapat diketahui dengan lebih jelas.
