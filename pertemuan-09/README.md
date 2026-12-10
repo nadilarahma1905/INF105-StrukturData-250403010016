@@ -5,7 +5,7 @@
 **Topik:** Konstruksi Binary Tree Kustom dan Algoritma Traversal (DFS & BFS)
 
 **Nama:** Nadila Rahma Anggraini  
-**NIM:** 20403010016
+**NIM:** 250403010016
 **Kelas:** A
 
 
