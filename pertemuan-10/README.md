@@ -1,7 +1,7 @@
 ## PRAKTIKUM 10 – BINARY SEARCH TREE DAN AVL TREE
 
 **Nama:** Nadila Rahma Anggraini  
-**NIM:** 20403010016
+**NIM:** 250403010016
 **Kelas:** A
 
 ## A. Dokumentasi Hasil Praktikum
