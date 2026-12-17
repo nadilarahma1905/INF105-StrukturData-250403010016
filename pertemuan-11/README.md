@@ -9,10 +9,11 @@ Identitas Mahasiswa
 
 ### A. Dokumentasi Hasil Praktikum
 
-1. Hasil Eksekusi Program
+### 1. Hasil Eksekusi Program
 
-Berikut merupakan tangkapan layar hasil eksekusi program "praktikum_11.py" yang menampilkan implementasi GraphMatrix, GraphList, serta proses penelusuran graf menggunakan BFS dan DFS.
+![Hasil Praktikum 11](./images/hasilpraktikum.png)
 
+<<<<<<< Updated upstream
 ![Hasil Eksekusi Praktikum 11](images/hasilpraktikum.png)
 
 2. Hasil Pengujian Unit Test
@@ -20,7 +21,11 @@ Berikut merupakan tangkapan layar hasil eksekusi program "praktikum_11.py" yang 
 Pengujian dilakukan menggunakan "unittest" untuk memastikan setiap fungsi pada GraphMatrix dan GraphList berjalan sesuai dengan hasil yang diharapkan.
 
 ![Hasil Pengujian Unit Test](images/test.png)
+=======
+### 2. Hasil Pengujian Unit Test
+>>>>>>> Stashed changes
 
+![Hasil Pengujian Unit Test](./images/test.png)
 B. Pertanyaan Analisis
 
 1. Pola Simetri Adjacency Matrix pada Graf Tak Berarah
