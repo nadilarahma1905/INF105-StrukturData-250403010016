@@ -11,7 +11,7 @@ Identitas Mahasiswa
 
 ### 1. Hasil Eksekusi Program
 
-![Hasil Praktikum 11](./images/hasilpraktikum.png)
+![Hasil Praktikum 11](./images/hasilpraktikumm.png)
 
 <<<<<<< Updated upstream
 ![Hasil Eksekusi Praktikum 11](images/hasilpraktikum.png)
