@@ -13,13 +13,13 @@ Identitas Mahasiswa
 
 Berikut merupakan tangkapan layar hasil eksekusi program "praktikum_11.py" yang menampilkan implementasi GraphMatrix, GraphList, serta proses penelusuran graf menggunakan BFS dan DFS.
 
-"Hasil Eksekusi Praktikum 11" (images/hasilpraktikum.png)
+![Hasil Eksekusi Praktikum 11](images/hasilpraktikum.png)
 
 2. Hasil Pengujian Unit Test
 
 Pengujian dilakukan menggunakan "unittest" untuk memastikan setiap fungsi pada GraphMatrix dan GraphList berjalan sesuai dengan hasil yang diharapkan.
 
-"Hasil Pengujian Unit Test" (images/test.png)
+![Hasil Pengujian Unit Test](images/test.png)
 
 B. Pertanyaan Analisis
 
