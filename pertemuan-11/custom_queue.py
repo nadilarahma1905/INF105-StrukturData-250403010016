@@ -1,7 +1,7 @@
 class QueueNode:
     """Simpul internal untuk antrean BFS."""
 
-    def _init_(self, data):
+    def __init__(self, data):
         self.data = data
         self.next = None
 
@@ -9,7 +9,7 @@ class QueueNode:
 class LinkedQueue:
     """Implementasi ADT Queue berbasis Linked List dari scratch."""
 
-    def _init_(self):
+    def __init__(self):
         self._front = None
         self._rear = None
         self._size = 0
