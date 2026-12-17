@@ -17,11 +17,6 @@ Identitas Mahasiswa
 
 Pengujian dilakukan menggunakan "unittest" untuk memastikan setiap fungsi pada GraphMatrix dan GraphList berjalan sesuai dengan hasil yang diharapkan.
 
-![Hasil Pengujian Unit Test](images/test.png)
-=======
-### 2. Hasil Pengujian Unit Test
->>>>>>> Stashed changes
-
 ![Hasil Pengujian Unit Test](./images/test.png)
 B. Pertanyaan Analisis
 
