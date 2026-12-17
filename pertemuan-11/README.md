@@ -13,9 +13,6 @@ Identitas Mahasiswa
 
 ![Hasil Praktikum 11](./images/hasilpraktikumm.png)
 
-<<<<<<< Updated upstream
-![Hasil Eksekusi Praktikum 11](images/hasilpraktikum.png)
-
 2. Hasil Pengujian Unit Test
 
 Pengujian dilakukan menggunakan "unittest" untuk memastikan setiap fungsi pada GraphMatrix dan GraphList berjalan sesuai dengan hasil yang diharapkan.
